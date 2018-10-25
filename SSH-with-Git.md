@@ -9,7 +9,7 @@ If you don't want to reenter your passphrase every time you use your SSH key, yo
 1. Open Terminal.
 1. Paste the text below, substituting in your GitHub email address.
 
-                               $ ssh-keygen -t rsa -b 4096 -C "shreyansh.pandey@nullshastra.com"## ## 
+                    $ ssh-keygen -t rsa -b 4096 -C "shreyansh.pandey@nullshastra.com"
 1. When you're prompted to "Enter a file in which to save the key," press Enter. This accepts the default file location.
 1. At the prompt, type a secure passphrase. 
 
@@ -22,20 +22,20 @@ With SSH keys, if someone gains access to your computer, they also gain access t
 
 You can change the passphrase for an existing private key without regenerating the keypair by typing the following command(If your key already has a passphrase, you will be prompted to enter it before you can change to a new passphrase.):
 
-                                                     $ ssh-keygen -p
+                                          $ ssh-keygen -p
 
 
 ## Adding your SSH key to the ssh-agent
 
 1. Start the ssh-agent in the background.
 
-                                                    eval "$(ssh-agent -s)"
+                                        eval "$(ssh-agent -s)"
 
 1. Add your SSH private key to the ssh-agent. 
 
 If you created your key with a different name, or if you are adding an existing key that has a different name, replace id_rsa in the command with the name of your private key file.
 
-                                                     ssh-add ~/.ssh/id_rsa
+                                        ssh-add ~/.ssh/id_rsa
 
 ## Adding a new SSH key to your GitHub account
 
@@ -62,7 +62,7 @@ Before you generate an SSH key, you can check to see if you have any existing SS
 1. Open Terminal.
 1. Enter command to see if existing SSH keys are present:
 
-                                                      ls -al ~/.ssh
+                                           ls -al ~/.ssh
 
 1. Check the directory listing to see if you already have a public SSH key.
 1. By default, the filenames of the public keys are one of the following:
@@ -78,7 +78,7 @@ When you test your connection, you'll need to authenticate this action using you
 1. Open Terminal.
 1. Enter the following:
 
-                                                  ssh -T git@github.com
+                                       ssh -T git@github.com
 
 ## About SSH
 
